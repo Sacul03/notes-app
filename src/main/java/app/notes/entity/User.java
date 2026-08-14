@@ -9,14 +9,14 @@ import lombok.Data;
 public class User {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
+    private Long userId;
 
     @Column(nullable = false, unique = true)
-    private String username;
+    private String userName;
 
     @Column(nullable = false)
-    private String password;
+    private String userPassword;
 
     @Column(nullable = false, unique = true)
-    private String email;
+    private String userEmail;
 }
